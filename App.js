@@ -115,7 +115,7 @@ const TransactionList = () => {
     return <p>No transactions found</p>;
 
   return (
-    <div style={{ marginTop: 200 }}>
+    <div style={{ marginTop: 20 }}>
       <h3>Transactions</h3>
       {filteredTransactions.map((t) => (
         <div key={t.id}>
